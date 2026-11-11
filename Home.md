@@ -13,3 +13,7 @@ It reads your docs, data and code and never edits them.
 - [FAQ](FAQ)
 
 Latest release: [v0.1.0](https://github.com/m4bwav/ludowright/releases/tag/v0.1.0).
+
+## Works with
+
+How ludowright fits with other plugins, and why each pair is worth installing together: [Works with](Works-with).
