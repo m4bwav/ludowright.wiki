@@ -1,5 +1,3 @@
-# Reviewing a game in development
-
 A game still being built has a to-do list, and a careless review reads it as defects. The first real review (October 2026, a deck-builder in Unity) led with "the Shuttle win is unreachable" and "70 of 82 reward cards are not coded". Both were true, and both were simply not built yet.
 
 Since 0.1.0 the review:

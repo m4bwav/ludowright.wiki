@@ -1,5 +1,3 @@
-# FAQ
-
 **Will it change my game's files?** No. It reads docs, data and code and writes its own files beside them.
 
 **Does it quote the books?** No. The knowledge files are paraphrased from 27 design books with chapter citations, never copied text.

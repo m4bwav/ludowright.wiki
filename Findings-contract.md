@@ -1,5 +1,3 @@
-# Findings contract
-
 Format `ludowright-findings`, version **1.1**. Other plugins and agents can ask ludowright for a review and read the result without parsing prose. Minor versions only add optional fields or categories; a breaking change would be 2.0. Files written as 1.0 still validate.
 
 The full field table and an example are in the [README](https://github.com/m4bwav/ludowright#findings-contract). Required on every finding: `id`, `severity`, `category`, `title`, `location`, `principle`, `evidence`, `suggestion`. Improvement files also need `impact` and `effort`.
