@@ -30,6 +30,12 @@ Repository: https://github.com/m4bwav/madnesswright
 
 ludowright says what to change and why; madnesswright knows how to change it in MADNESS: Project Nexus (MadCards, waves, SceneTools levels) and holds the playtest templates for that game. Flow: a review finds a wave spike, madnesswright edits the wave table, and its playtest template measures the fix. The same split applies to unity-agent and roblox-agent.
 
+## game-juice
+
+Repository: https://github.com/m4bwav/game-juice
+
+ludowright judges rules and balance; game-juice owns feel (screen shake, hit-stop, squash and stretch, coyote time). A finding that depends on feel gets `category: feel` and `handoff: juice-scan`, and juice-scan turns it into ranked suggestions with a file, a function and starting numbers. When combat lands weakly but the damage numbers are fine, ludowright says so and juice-scan finds the missing hit-stop and flash. Use both when a game feels wrong and you don't yet know whether the cause is the rules or the feedback.
+
 ## askwright
 
 Repository: https://github.com/m4bwav/askwright
