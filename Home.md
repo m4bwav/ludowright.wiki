@@ -12,7 +12,7 @@ It reads your docs, data and code and never edits them.
 - [Reviewing a game in development](Reviewing-a-game-in-development): stage and `built`
 - [FAQ](FAQ)
 
-Latest release: [v0.1.0](https://github.com/m4bwav/ludowright/releases/tag/v0.1.0).
+Latest release: [v0.1.71](https://github.com/m4bwav/ludowright/releases/tag/v0.1.71).
 
 ## Works with
 
