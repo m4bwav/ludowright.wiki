@@ -9,6 +9,7 @@ It reads your docs, data and code and never edits them.
 - [Getting started](Getting-started): install and the first review
 - [Findings contract](Findings-contract): the JSON other tools read, version 1.1
 - [ldw.py commands](Commands): the counting tool, with real output
+- [Command list](Command-List): every command of `ldw.py` 0.1.91 with its options, from the tool's own help.
 - [Reviewing a game in development](Reviewing-a-game-in-development): stage and `built`
 - [FAQ](FAQ)
 
